@@ -63,7 +63,7 @@ This repository is for distribution and documentation. Auto DJ+ is distributed i
 
 ## First installation
 
-1. Go to the [Releases page](autodjplus-releases/releases) and download the Auto DJ+ ZIP file listed under **Assets**. Do not download the automatically generated **Source code** archives.
+1. Go to the [Releases page](https://github.com/pai-natal/autodjplus-releases/tags) and download the Auto DJ+ ZIP file listed under **Assets**. Do not download the automatically generated **Source code** archives.
 2. Extract the ZIP file to a temporary folder.
 3. Close MusicBee completely.
 4. Copy `mb_AutoDjPlus.dll` into the `Plugins` folder in your MusicBee installation directory:
