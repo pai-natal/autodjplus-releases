@@ -25,6 +25,10 @@ There is a learning curve, but once you've configured the plugin to suit your pr
 
 My own library contains nearly 500,000 files and I use a fairly average computer, so performance and optimisation have been important priorities throughout development. Initial preparation times will vary depending on your library size, hardware and radio configuration.
 
+## Download
+
+[Download Auto DJ+ — Releases](https://github.com/pai-natal/autodjplus-releases/releases)
+
 ## Screenshots
 
 ### Radios
@@ -63,7 +67,7 @@ This repository is for distribution and documentation. Auto DJ+ is distributed i
 
 ## First installation
 
-1. Go to the [Releases page](https://github.com/pai-natal/autodjplus-releases/tags) and download the Auto DJ+ ZIP file listed under **Assets**. Do not download the automatically generated **Source code** archives.
+1. Go to the [Releases page](https://github.com/pai-natal/autodjplus-releases/releases) and download the Auto DJ+ ZIP file listed under **Assets**. Do not download the automatically generated **Source code** archives.
 2. Extract the ZIP file to a temporary folder.
 3. Close MusicBee completely.
 4. Copy `mb_AutoDjPlus.dll` into the `Plugins` folder in your MusicBee installation directory:
