@@ -25,12 +25,28 @@ There is a learning curve, but once you've configured the plugin to suit your pr
 
 My own library contains nearly 500,000 files and I use a fairly average computer, so performance and optimisation have been important priorities throughout development. Initial preparation times will vary depending on your library size, hardware and radio configuration.
 
-## Download and installation
+## Screenshots
 
-- [Download Auto DJ+ from Releases](https://github.com/ivanfclemente/autodjplus-releases/releases)
-- [Installation, updates and troubleshooting](INSTALLATION.md)
+### Radios
+![Radios](screenshots/radios.webp)
 
-Auto DJ+ is developed for MusicBee on Windows and targets .NET Framework 4.8. Development and testing have used MusicBee 3.7.
+### Auto DJ — Filter Panel
+![Auto DJ Filters](screenshots/autodj-filters.webp)
+
+### Playlists
+![Playlists](screenshots/playlists.webp)
+
+### Discographies
+![Discographies](screenshots/discography.webp)
+
+### Now Playing
+![Now Playing](screenshots/now-playing.webp)
+
+### Radio Configuration
+![Radio Configuration](screenshots/edit-radio.webp)
+
+### Artwork Customisation
+![Artwork Customisation](screenshots/appearance.webp)
 
 ## Feedback and support
 
