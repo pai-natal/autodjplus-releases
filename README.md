@@ -1,46 +1,72 @@
 # autodjplus-releases
 Auto DJ+ for MusicBee – Official downloads, documentation and support.
 
-Auto DJ+ for MusicBee
+# Installing Auto DJ+ for MusicBee
 
-Rediscover your music library.
+## Requirements
 
-Auto DJ+ is a plugin for MusicBee designed to offer a different way to explore, display and enjoy your own music collection, particularly if you have a large library.
+- MusicBee 3.7 for Windows (tested version).
+- .NET Framework 4.8 or 4.8.1 (already included in recent versions of Windows 10 and Windows 11).
 
-I originally developed it around my own listening habits and needs, but tried to make it flexible and customisable enough for other listeners to use in very different ways.
+## First installation
 
-Main features
+1. Go to the [Releases page](https://github.com/ivanfclemente/autodjplus-releases/releases) and download the Auto DJ+ ZIP file listed under **Assets**. Do not download the automatically generated **Source code** archives.
+2. Extract the ZIP file to a temporary folder.
+3. Close MusicBee completely.
+4. Copy `mb_AutoDjPlus.dll` into the `Plugins` folder in your MusicBee installation directory:
 
-Auto DJ — A fully configurable filter panel. Create, combine, save and activate filters with just a few clicks, without having to create a new playlist every time.
+   - Standard installation: `C:\Program Files (x86)\MusicBee\Plugins\` (or the equivalent folder in your chosen installation directory).
+   - Portable installation: the `Plugins` folder next to `MusicBee.exe`.
 
-Radios — Build your own radio stations from your music library. Mix multiple sources and filters, assign percentages, set minimum and maximum limits and playback rules, organise stations into categories and create custom artwork.
+5. Start MusicBee.
+6. Create a new tab dedicated to Auto DJ+ (recommended).
+7. Open **Preferences > Layout > Arrange Panels**.
+8. Find **AutoDJ Plus** in the available panels and drag it into the **Main Panel**.
+9. Auto DJ+ is designed to occupy the Main Panel on its own, with no other elements apart from the mandatory **Files** element. Remove any other elements from the Main Panel and apply the layout changes.
 
-Playlists — Browse and play playlists in a visual, artwork-based interface with customisable covers and display options.
+Auto DJ+ should now appear in MusicBee.
 
-Discographies — Create and explore artist discographies with configurable layouts, sections, headers and grouping options. Organise studio albums, live recordings, collaborations and side projects in your own way.
+## Updating Auto DJ+
 
-Playlist Curator — Build and organise playlists using multiple music pools, custom sections, labels and filters, with greater control over their content and structure.
+1. Download and extract the new release ZIP.
+2. Close MusicBee completely.
+3. Replace the existing `mb_AutoDjPlus.dll` in the same `Plugins` folder used for the original installation. Replace any additional release files if instructed.
+4. Restart MusicBee.
 
-Playback Planning — Create listening sessions that combine different radios, playlists, discographies and Auto DJ selections into a single playback plan.
+Your filters, radios and other plugin settings are stored separately from the DLL. There is no need to delete them when updating. To be safe, keep a backup of the `AutoDjPlus` data folder in MusicBee's persistent storage directory, particularly before installing a beta or major update. Close MusicBee before making or restoring a backup.
 
-Auto DJ+ can be used within the regular MusicBee layout or expanded into a full-screen view. Album artwork and visual customisation are an important part of the experience.
+## Troubleshooting
 
-There is a learning curve, but once you've configured the plugin to suit your preferences, most everyday interactions require only a few clicks.
+### AutoDJ Plus is missing from Arrange Panels
 
-Large music libraries
+- Check that you extracted the ZIP and copied the DLL itself, not the ZIP, to the correct `Plugins` folder.
+- Restart MusicBee completely.
+- Check that the required .NET Framework runtime is installed.
+- Verify that there are no duplicate copies of the plugin.
 
-My own library contains nearly 500,000 files and I use a fairly average computer, so performance and optimisation have been important priorities throughout development. Initial preparation times will vary depending on your library size, hardware and radio configuration.
+### The old version is still running after an update
 
-Download and installation
+Close MusicBee and check that `mb_AutoDjPlus.dll` in the installation directory’s `Plugins` folder has been replaced by the new version. Make sure no older duplicate is being loaded, then reopen MusicBee.
 
-Download Auto DJ+ from Releases
+### Radios are still loading
 
-Installation, updates and troubleshooting
+Initial preparation times depend on library size, the number and complexity of radios and the computer's performance. Wait for preparation to complete. If the process does not finish or a radio remains unavailable, report the issue with your system and library details.
 
-Auto DJ+ is developed for MusicBee on Windows and targets .NET Framework 4.8. Development and testing have used MusicBee 3.7.
+## Uninstalling
 
-Feedback and support
+1. Remove the AutoDJ Plus panel from your MusicBee layout, if desired.
+2. Close MusicBee completely.
+3. Remove `mb_AutoDjPlus.dll` from the folder where it was installed.
+4. Restart MusicBee.
 
-Feedback, suggestions and bug reports are welcome. When reporting an issue, please include the Auto DJ+ release version, your MusicBee version, Windows version, approximate library size and the steps needed to reproduce the issue.
+Keep the `AutoDjPlus` data folder if you might reinstall the plugin later. Deleting that folder is optional and removes your saved plugin configuration and data; make a backup first.
 
-This repository is for distribution and documentation. Auto DJ+ is distributed in compiled form; the source code is not published here.
+## Reporting an issue
+
+Please include:
+
+- Auto DJ+ release version and MusicBee version.
+- Windows version and whether MusicBee is installed or portable.
+- Approximate number of music files and, if relevant, configured radios.
+- A description of the problem, steps to reproduce it and relevant screenshots or error messages.
+
